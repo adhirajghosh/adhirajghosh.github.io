@@ -473,8 +473,8 @@
   },
   "misses": {
     "buk-gu|KR": {
-      "tries": 4,
-      "lastTried": "2026-11-01",
+      "tries": 5,
+      "lastTried": "2026-12-01",
       "reason": "no-results"
     }
   }
