@@ -545,6 +545,10 @@
     "wolverhampton|GB": [
       52.5855,
       -2.123
+    ],
+    "sacramento|US": [
+      38.5816,
+      -121.4944
     ]
   },
   "misses": {
